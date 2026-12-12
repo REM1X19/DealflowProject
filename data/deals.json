@@ -1,0 +1,15 @@
+[
+  {
+    "id": "deal-initial-1",
+    "title": "Malwa Crunch × Sharma Foods Contract Manufacturing",
+    "buyerCompanyId": "c004",
+    "supplierCompanyIds": ["c001"],
+    "needId": "c004-need-1",
+    "stage": "in_discussion",
+    "isRescued": false,
+    "estimatedMonthlyQty": 2000,
+    "notes": "Initial sample run under review.",
+    "createdAt": "2026-01-18T10:15:00.000Z",
+    "updatedAt": "2026-01-18T10:15:00.000Z"
+  }
+]

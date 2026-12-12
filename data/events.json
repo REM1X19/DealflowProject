@@ -1,0 +1,17 @@
+[
+  {
+    "id": "evt-initial-1",
+    "type": "company_created",
+    "companyId": "c001",
+    "summary": "Sharma Foods joined DealFlow with a 20,000 pouches/month need and 8,000 kg/month spare contract manufacturing capacity.",
+    "createdAt": "2026-01-10T09:00:00.000Z"
+  },
+  {
+    "id": "evt-initial-2",
+    "type": "connection_requested",
+    "companyId": "c004",
+    "targetCompanyId": "c001",
+    "summary": "Malwa Crunch sent a connection request to Sharma Foods for contract namkeen manufacturing.",
+    "createdAt": "2026-01-18T10:00:00.000Z"
+  }
+]
